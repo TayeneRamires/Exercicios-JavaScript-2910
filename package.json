@@ -1,5 +1,27 @@
 {
   "dependencies": {
+    "@types/node": "^24.10.0",
     "readline-sync": "^1.4.10"
-  }
+  },
+  "devDependencies": {
+    "@types/readline-sync": "^1.4.8"
+  },
+  "name": "atividades-iniciais-js",
+  "version": "1.0.0",
+  "description": "Este repositório contém minhas atividades do **Bootcamp Generation Brasil - Full Stack JavaScript**.  \r Aqui estão os códigos das aulas, desafios e práticas que venho desenvolvendo durante o curso.  \r Cada exercício foi pensado para reforçar a lógica de programação e o raciocínio aplicado ao desenvolvimento.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TayeneRamires/Exercicios-JavaScript-2910.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TayeneRamires/Exercicios-JavaScript-2910/issues"
+  },
+  "homepage": "https://github.com/TayeneRamires/Exercicios-JavaScript-2910#readme"
 }
