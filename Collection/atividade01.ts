@@ -7,7 +7,7 @@ for(indice = 1; indice <= 5; indice++){
   cores.push(cor);
 }
 console.log("\nListar todas as cores: ");
-for(let cor of cores){
+for(cor of cores){
     console.log(cor);
 }
 cores.sort();
