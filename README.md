@@ -66,12 +66,7 @@ Aqui estão os códigos das aulas, desafios e práticas que venho realizando par
 
 ---
 
-## 💬 Sobre mim
-👩‍💻 **Tayene Ramires**  
-🎓 Graduanda em **Sistemas de Informação (FIT)** e formada em **Ciências Contábeis**  
-📍 Estudante da **Generation Brasil — Full Stack JavaScript**  
-💡 Em transição da área **financeira para a tecnologia**, apaixonada por **lógica, dados e desenvolvimento de software**.  
-
----
-
-📌 *“Aprender a programar é aprender a pensar de forma estruturada e criativa.”* 💭✨
+## 👩‍💻 Autora
+**Tayene Ramires**  
+Estudante de Sistemas de Informação | Full Stack em formação  
+JavaScript • TypeScript • Node.js • NestJS • HTML • CSS • SQL
